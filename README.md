@@ -1,2 +1,1 @@
-# mic-wave-pygame-karaoke-
-pygame
+# mic-wave-pygame-karaoke
